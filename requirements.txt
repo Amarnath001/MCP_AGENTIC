@@ -1,0 +1,17 @@
+# MCP Task Planning Agent
+# Python 3.11+
+
+# MCP server & client
+mcp[cli]>=1.0.0
+
+# Web (FastAPI + MCP HTTP transport)
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Data & config
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# Optional LLM (uncomment if using)
+# openai>=1.12.0
+google-generativeai>=0.3.0
